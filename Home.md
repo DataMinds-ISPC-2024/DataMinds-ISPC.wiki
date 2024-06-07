@@ -14,3 +14,13 @@ Usuario de GitHub
 6 23003671 |Edgar Fabián Herrera| DataMinds-ISPC-2024/DataMinds-ISPC edgarherrera2023|
 7 38138966 |María Gabriela López| DataMinds-ISPC-2024/DataMinds-ISPC papeldearroz|
 8 39058013 |Trinidad Ayán |DataMinds-ISPC-2024/DataMinds-ISPC triniayan|
+Welcome to the PROYECTO-FINAL-2024 wiki! creacion del Repositorio  asi surgio el nombre de La Organizacion 
+Herrera | Edgar | edgarherrera849@gmail.com | Edgar Herrera2023
+-- | -- | -- | --
+Ayán | María Trinidad | mariatrinidadayan@gmail.com | https://github.com/triniayan
+Benavidez | Laila Ayelén | benavidezlaila@gmail.com | https://github.com/Laila-Benavidez
+NÜESCH | Christian Simón Alejandro | zamayonero@gmail.com | https://github.com/naitsirh
+Trujillo | Maria Celeste | celestetru@hotmail.com | https://github.com/CeleTru
+Escalante Aguero | María Fernanda | ferescalante86@gmail.com | https://github.com/FerEscalante86
+Marcolini | León | leon.marcolini@gmail.com | https://github.com/LeonMarcolini
+Giordano | Ariel Eduardo | giordanoariel75@gmail.com | https://github.com/GIORDIAR
