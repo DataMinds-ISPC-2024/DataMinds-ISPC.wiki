@@ -8,7 +8,7 @@ GitHub
 Usuario de GitHub
 
 Welcome to the PROYECTO-FINAL-2024 wiki! creacion del Repositorio  asi surgio el nombre de La Organizacion 
-Herrera | Edgar | edgarherrera849@gmail.com | Edgar Herrera2023
+Apellido | Nombre | Correo Electronico  | Usuarios de Github
 -- | -- | -- | --
 Ayán | María Trinidad | mariatrinidadayan@gmail.com | https://github.com/triniayan
 Angiolini|Sofía Carla | @gmail.com | https://github.com/SofiaAngiolini
