@@ -17,4 +17,4 @@ Valvassori|Etelvina Graciela | .com | https://github.com/EtelvinaValvassori|
 López| María Gabriela| @gmail.com | https://github.com/papeldearroz|
  Donati| Camila | @gmail.com | https://github.com/SofiaAngiolini|
 Giordano | Ariel Eduardo | giordanoariel75@gmail.com | https://github.com/GIORDIAR|
-Herrera |Edgar Fabián |edgarherrera849@gmail.com|ehttps://github.com/dgarherrera2023|
+Herrera |Edgar Fabián |edgarherrera849@gmail.com|https://github.com/dgarherrera2023|
