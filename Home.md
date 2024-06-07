@@ -15,6 +15,6 @@ Angiolini|Sofía Carla | @gmail.com | https://github.com/SofiaAngiolini
 Quiroga | Fernanda| @gmail.com | https://github.com/Fernanda63
 Valvassori|Etelvina Graciela | .com | https://github.com/EtelvinaValvassori
 López| María Gabriela| @gmail.com | https://github.com/ papeldearroz
- Donati| Camila | leon.marcolini@gmail.com | https://github.com/SofiaAngiolini
+ Donati| Camila | @gmail.com | https://github.com/SofiaAngiolini
 Giordano | Ariel Eduardo | giordanoariel75@gmail.com | https://github.com/GIORDIAR
 Herrera |Edgar Fabián |edgarherrera849@gmail.com|ehttps://github.com/dgarherrera2023|
